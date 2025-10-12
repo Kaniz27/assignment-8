@@ -23,9 +23,7 @@ const PhoneDetails = () => {
         <div>
           <h1 className="text-3xl font-bold mb-4 text-gray-800">Doctor’s Profile Details</h1>
           <p className="text-gray-600 leading-relaxed">
-            Lorem ipsum dolor sit amet consectetur. Sit enim blandit orci tortor amet ut.
-            Suscipit sed est fermentum magna. Quis vitae tempus <br />
-            facilisis turpis imperdiet mattis donec dignissim volutpat.
+           Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's <br />a routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.
           </p>
         </div>
       </div>

@@ -40,7 +40,7 @@ const ServiceCard = () => {
       </figure>
       <div className="card-body items-center text-center">
         <h2 className="card-title text-4xl font-bold">367+</h2>
-        <p className='opacity-50'>Total Doctors</p>
+        <p className='opacity-50'>Total Stuffs</p>
       </div>
     </div>
 
@@ -55,7 +55,7 @@ const ServiceCard = () => {
       </figure>
       <div className="card-body items-center text-center">
         <h2 className="card-title text-4xl font-bold">19000+</h2>
-        <p className='opacity-50'>Total Doctors</p>
+        <p className='opacity-50'>Patients</p>
       </div>
     </div>
 
@@ -70,7 +70,7 @@ const ServiceCard = () => {
       </figure>
       <div className="card-body items-center text-center">
         <h2 className="card-title text-4xl font-bold">300+</h2>
-        <p className='opacity-50'>Total Stuffs</p>
+        <p className='opacity-50'>Total Reviews</p>
       </div>
     </div>
 
