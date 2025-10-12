@@ -6,15 +6,14 @@ const Hero = ({ handleSearch }) => {
 
   return (
     <div>
-      <div className="container mx-auto flex flex-col-reverse lg:flex-row items-center px-16 lg:px-20">
+      <div className="container mx-auto flex flex-col-reverse lg:flex-row items-center px-16 rounded-3xl lg:px-20 bg-white">
         {/* Text Section */}
         <div className="flex flex-col items-center justify-center min-h-screen bg-gray-50 p-6">
-          <h1 className="text-4xl font-bold text-gray-800">
-            Welcome to Our Website
+          <h1 className="text-4xl font-bold text-gray-800 text-center py-5hear">
+           Dependable Care, Backed by Trusted <br /> Professionals.
           </h1>
           <p className="text-gray-600 text-center">
-            Discover amazing services and explore endless opportunities with
-            us. Start your journey today!
+            Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's <br /> a routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.
           </p>
 
           {/* Search */}
@@ -36,15 +35,15 @@ const Hero = ({ handleSearch }) => {
                 type="submit"
                 className="bg-blue-500 text-white px-4 py-2 rounded-full hover:bg-blue-600"
               >
-                Search
+                Search Now
               </button>
             </div>
           </form>
 
           {/* Banner Images */}
-          <div className="flex gap-5 justify-between py-10">
-            <img src={heroImage} alt="Hero" className="w-140 rounded-lg shadow-lg" />
-            <img src={heroImage} alt="Hero" className="w-140 rounded-lg shadow-lg" />
+          <div className="flex flex-col md:flex-row gap-8 justify-between items-center py-10 container mx-auto px-16">
+            <img src={heroImage} alt="Hero" className="w-120 rounded-lg shadow-lg" />
+            <img src={heroImage} alt="Hero" className="w-120 rounded-lg shadow-lg" />
           </div>
         </div>
       </div>

@@ -16,13 +16,13 @@ const Card = ({ phone }) => {
           />
         </figure>
         <div className="card-body items-center text-center">
-          <h2 className="card-title">{name}</h2>
-          <p>{designation}</p>
-          <p>{reg_id}</p>
+          <h2 className="card-title text-2xl">{name}</h2>
+          <p className="text-black opacity-50">{designation}</p>
+          <p className="">{reg_id}</p>
            <div className="card-actions">
           {/*  Link  */}
           <Link to={`/phonedetails/${reg_id}`}>
-            <button className="btn btn-primary">View Detail</button>
+            <button className="btn bg-white text-blue-500 rounded-3xl  px-10  text-[12px]">View Details</button>
           </Link>
         </div>
         </div>

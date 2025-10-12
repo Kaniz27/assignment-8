@@ -5,7 +5,7 @@ import Footer from './Footer';
 
 const MainLayOut = () => {
     return (
-        <div>
+        <div className='bg-[#f2f2f2]'>
            <Header></Header>
            <div className='min-h-[calc(100vh-220px)] '>
             <Outlet></Outlet> 
