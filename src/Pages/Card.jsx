@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router";
+import { Link } from "react-router-dom"; 
 
 const Card = ({ phone }) => {
   const { name, designation, reg_id, image } = phone; 

@@ -2,6 +2,7 @@ import React from "react";
 
 const BlogsPage = () => {
   return (
+    
     <div className="container mx-auto py-12 px-6 space-y-8">
       <h1 className="text-4xl font-bold text-center mb-10 text-blue-700">
         📘 React Blogs

@@ -56,7 +56,7 @@ const BookNowButton = ({ doctor }) => {
 
       {/* Book button */}
       <div className="flex justify-center">
-        <button
+        <button 
           className="btn bg-blue-500 text-white font-bold rounded-3xl py-3 w-full text-lg hover:bg-blue-600"
           onClick={handleBooking}
         >

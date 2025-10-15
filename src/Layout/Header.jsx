@@ -1,6 +1,8 @@
+
 import React from 'react';
 import logo from "../assets/logo.png"; 
-import { NavLink } from 'react-router';
+import { NavLink } from 'react-router-dom';
+
 
 const Header = () => {
     return (
